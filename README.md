@@ -1,2 +1,1 @@
-# PlanetsLandingPage
-Planets group project homepage
+# Personality-Planets-Landing-Page
